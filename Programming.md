@@ -20,7 +20,11 @@ DDS/Ros domain id
 ## Nodes
 ### Communication node
 This node is responsible for communication with the Arduino. It's a python node based on PySerial. 
-It's using the [Custom Communication Protocol](#Communication Protocol) 
+It's using the [Communication Protocol](#Communication-Protocol) described lower.
+The node provides two services and two topics.
+
+**Service 1**: _Scorpius/Serial_Config_
+
 
 # Microcontroller
 
