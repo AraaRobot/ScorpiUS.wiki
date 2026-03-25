@@ -1,20 +1,27 @@
 # Overview
+Hexapod = scorpion
 
-Hexapode
-it is a scorpion
+## Body
+_insert photo of the body here_
 
-body
+Where are the leg positionned on the body, with what angle
+
 positionning of electrical components on the body
 
 
-6 legs
+## Legs
 2 servos per legs
+
 4 bar mecanism
+
 embout de TPU
 
-Tail
+## Tail
 piece of the QUEUE
+
 pulley and ropes
-base
-marker at the end of the tail
+
+base of the tail
+
+marker at the end of the tail to simulate the tool of the hexapod
 
