@@ -96,8 +96,24 @@ Quality of Service:
 
 # Microcontroller
 
-[!WARNING]
-When flashing the Arduino, make sure that the **serial node** on the Pi is **closed**
+## Flashing the Arduino
+The arduino is flashed using the platform IO extension in VS code. 3 environments are provided for different types of builds.
+
+>[!WARNING]
+>When flashing the Arduino, make sure that the **serial node** on the Pi is **closed**
+
+Release:
+
+This is the environment to use when running normally with the ROS2 comm node running. Serial messages are all encoded hex which can be viewed (still encoded) in the platform IO serial monitor or using the comm node.
+
+Debug:
+
+This environment is used for debugging, it provides human readable text in the platform IO serial monitor as well as the encoded HEX version. You can use this environment when you plug the Arduino directly into your laptop instead of using the raspberry Pi.
+
+Manual:
+
+This environment is used to test individual servos manually using keyboard inputs from your laptops. Serial messages are provided in human readable format on the platform IO serial monitor.
+
 
 # Communication Protocol
 
@@ -105,4 +121,14 @@ When flashing the Arduino, make sure that the **serial node** on the Pi is **clo
 On the Pi:
 ```bash
 ros2 launch scorpius_main main.launch.py
+```
+
+On your laptop:
+```bash
+ros2 launch scorpius_main base.launch.py
+```
+
+For the simulation:
+```bash
+ros2 launch scorpius_sim sim.launch.py
 ```
