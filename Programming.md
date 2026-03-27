@@ -14,12 +14,46 @@ Starting the robot
 
 # ROS2
 ## Overview
-There are a total of 5 nodes needed to run the robot. Two are running on the Pi and three on the laptop.
+This sections aims to help you setup your laptop and your raspberry Pi to run the robot. It also provides an in depth explanation of the program architecture and design choices. In total, there are 5 different nodes that are needed to run the robot. Two are running on the Pi and three on the laptop.
 
 ## Setup
-Setting up your laptop
-Setting up the Pi
-DDS/Ros domain id
+### Setting up your laptop
+The laptop runs ROS2 nodes under Ubuntu 24.04 LTS, we recommend installing it to your computer over using WSL for easier DDS.
+You can watch this tutorial to download Ubuntu onto your computer: [Tutorial](https://www.youtube.com/watch?v=WiW4KN2rNZY)
+
+Once you have the OS setup you can run this command to setup your ROS2 workspace.
+```bash
+mkdir -p ~/scorpius_ws/src
+cd ~/scorpius_ws/src
+git clone https://github.com/AraaRobot/ScorpiUS.git
+```
+The workspace is where all the code, builds and logs will live. 
+
+Next you can install all the dependencies using the provisons script:
+```bash
+cd ~/scorpius_ws/src/ScorpiUS/scripts
+./provisions.sh
+```
+
+Next you need to [setup your environment variables](#environment-variables), they need to be the same on the Pi and the laptop.
+
+Once all of that is done you are finally ready to build the code! To build the code:
+```bash
+cd ~/scorpius_ws
+colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+```
+>[!TIP]
+>If you are frequently building the repositery, you can add the build command as a function to your ~/.bashrc .
+>Simply paste the build command and wrap it with function-name() { _pasted code_ }
+
+>[!TIP]
+>Having trouble building the code? Code that previously worked no longer does? Try cleaning your workspace by deleting your /build, /install and /log folders. This allows Colcon to do a full rebuild instead of only rebuilding changes.
+
+
+
+### Setting up the Pi
+
+### Environment variables
 
 ## Nodes
 ### Communication node
@@ -112,7 +146,7 @@ This environment is used for debugging, it provides human readable text in the p
 
 Manual:
 
-This environment is used to test individual servos manually using keyboard inputs from your laptops. Serial messages are provided in human readable format on the platform IO serial monitor.
+This environment is used to test individual servos manually using keyboard inputs from your laptop. Serial messages are provided in human readable format on the platform IO serial monitor.
 
 
 # Communication Protocol
