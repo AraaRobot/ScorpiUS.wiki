@@ -18,8 +18,7 @@ This sections aims to help you setup your laptop and your raspberry Pi to run th
 
 ## Setup
 ### Setting up your laptop
-The laptop runs ROS2 nodes under Ubuntu 24.04 LTS, we recommend installing it to your computer over using WSL for easier DDS.
-You can watch this tutorial to download Ubuntu onto your computer: [Tutorial](https://www.youtube.com/watch?v=WiW4KN2rNZY)
+The laptop runs ROS2 nodes under Ubuntu 24.04 LTS, we recommend installing it to your computer over using WSL because the native DDS is easier to use. You can watch [this](https://www.youtube.com/watch?v=WiW4KN2rNZY) tutorial to download Ubuntu onto your computer.
 
 Once you have the OS setup you can run this command to setup your ROS2 workspace.
 ```bash
@@ -44,7 +43,7 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 ```
 >[!TIP]
 >If you are frequently building the repositery, you can add the build command as a function to your ~/.bashrc .
->Simply paste the build command and wrap it with function-name() { _pasted code_ }
+>Simply paste the build command and wrap it with function-name() { _build command_ }
 
 >[!TIP]
 >Having trouble building the code? Code that previously worked no longer does? Try cleaning your workspace by deleting your /build, /install and /log folders. This allows Colcon to do a full rebuild instead of only rebuilding changes.
@@ -57,7 +56,7 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
 ## Nodes
 ### Communication node
-This node is responsible for communication with the Arduino. It's a python node based on PySerial. 
+This node is responsible for communication with the Arduino. It's a python based node running PySerial. 
 It's using the [Communication Protocol](#Communication-Protocol) described lower.
 The node provides two services and two topics.
 
@@ -119,7 +118,7 @@ Quality of Service:
 | Setting | Value |
 | ------- | ------- |
 | History | Keep last |
-| Depth | 1s |
+| Depth | 1 |
 | Reliability | Reliable | 
 | Durability | Transient local |
 | Deadline | 1s |
@@ -127,6 +126,23 @@ Quality of Service:
 | Liveliness | Automatic |
 | Liveliness_lease_duration| 1.5s | 
 
+### GUI node
+
+This node is responsible for the execution of the Qt user interface. The node runs fully in C++. 
+
+ 3 tabs are provided to have a full overview of the robot.
+
+**Debug tab**:
+
+This tab shows the teleop command for each servo
+
+**Controller tab**:
+
+This tab shows live inputs from the controller by subscribing to scorpius/joy. It also provides the ability to switch controller type and controller deadzone.
+
+**Serial tab**:
+
+This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and arduino jitter. 
 
 # Microcontroller
 
