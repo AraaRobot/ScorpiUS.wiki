@@ -5,11 +5,11 @@ The code base is composed of C++ and Python, the Pi and the laptop are running R
 # Table of contents
 [ROS2](#ROS2)
 
-Microcontroller
+[Microcontroller](#Microcontroller)
 
-Communication protocol
+[Communication protocol](#communication-protocol)
 
-Starting the robot
+[Starting the robot](#starting-the-robot)
 
 
 # ROS2
@@ -53,6 +53,19 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 ### Setting up the Pi
 
 ### Environment variables
+The environment variables need to be added to both your laptop and the Raspberry Pi so that they can be properly synchronised. We suggest adding them to your .bashrc instead of declaring them everytime you want to use the robot. To add them to your .bashrc use:
+```bash
+sudo nano ~/.bashrc
+```
+and paste:
+```bash
+source /opt/ros/jazzy/setup.bash
+export ROS_DOMAIN_ID=6
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+export RCUTILS_COLORIZED_OUTPUT=1
+source ~/scorpius_ws/install/setup.bash #Change the path if you used a different folder
+```
+
 
 ## Nodes
 ### Communication node
@@ -142,12 +155,12 @@ This tab shows live inputs from the controller by subscribing to scorpius/joy. I
 
 **Serial tab**:
 
-This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and arduino jitter. 
+This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and jitter.
 
 # Microcontroller
 
 ## Flashing the Arduino
-The arduino is flashed using the platform IO extension in VS code. 3 environments are provided for different types of builds.
+To flash the Arduino, use the platform IO extension in VS code. For your convenience, 3 environment are provided. 
 
 >[!WARNING]
 >When flashing the Arduino, make sure that the **serial node** on the Pi is **closed**
