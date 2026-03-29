@@ -157,6 +157,17 @@ This tab shows live inputs from the controller by subscribing to scorpius/joy. I
 
 This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and jitter.
 
+### Teleop node
+This node is responsible for calculating the servo positions using the controller inputs
+
+### Joy nodes
+These nodes handle the controllers. 
+
+The first node is the joy_node, a package imported from the ros2 jazzy library. The outputs of the controllers are published by this node to base/joy/main_raw. To learn more about this package see the [official ROS2 documentation](https://docs.ros.org/en/ros2_packages/jazzy/api/joy/index.html).
+
+The second node is the joy_formator node. This node formats the raw controller data, applies deadzones and is responsible for switching between the controllers at run time. 
+
+
 # Microcontroller
 
 ## Flashing the Arduino
