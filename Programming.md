@@ -46,7 +46,7 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 >Simply paste the build command and wrap it with function-name() { _build command_ }
 
 >[!TIP]
->Having trouble building the code? Code that previously worked no longer does? Try cleaning your workspace by deleting your /build, /install and /log folders. This allows Colcon to do a full rebuild instead of only rebuilding changes.
+>Having trouble building the code? Code that previously worked no longer does? Try cleaning your workspace by deleting your build/, install/ and log/ folders. This allows Colcon to do a full rebuild instead of only rebuilding changes.
 
 
 
