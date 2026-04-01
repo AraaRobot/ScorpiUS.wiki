@@ -8,6 +8,8 @@ Where are the leg positionned on the body, with what angle
 
 positionning of electrical components on the body
 
+-For the drive of the motors, it was decided to place it in the middle of the body since all of the 13 motors on the robot have to connect to it, so by placing it in the middle, the average distance between the motors and the drive is reduced which saves us from using extension cords.
+
 
 ## Legs
 2 servos per legs
