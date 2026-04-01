@@ -165,7 +165,32 @@ These nodes handle the controllers.
 
 The first node is the joy_node, a package imported from the ros2 jazzy library. The outputs of the controllers are published by this node to base/joy/main_raw. To learn more about this package see the [official ROS2 documentation](https://docs.ros.org/en/ros2_packages/jazzy/api/joy/index.html).
 
-The second node is the joy_formator node. This node formats the raw controller data, applies deadzones and is responsible for switching between the controllers at run time. 
+The second node is the joy_formator node. This node formats the raw controller data, applies deadzones and is responsible for switching between the controllers at run time. Both joysticks use the same deadzone.
+
+The joy_formator node provides a JoyConfig service on scorpius/joy_config:
+
+Request Arguments:
+| Argument | Type | Description |
+| ------- | ------- | ------- |
+| command | uint8 | Command type |
+| deadzone | float32 | Deadzone value between 0 and 1 |
+| type | string | Controller type |
+
+Command types are given as followed:
+
+```
+uint8 SET_DEADZONE = 0
+uint8 GET_DEADZONE = 1
+uint8 SET_TYPE = 2
+uint8 GET_TYPE = 3
+```
+
+Response:
+| Argument | Type | Description |
+| ------- | ------- | ------- |
+| success | bool | Request success |
+| response | string | Normal log response |
+| deadzone | float32 | Deadzone value |
 
 
 # Microcontroller
