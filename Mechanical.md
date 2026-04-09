@@ -23,7 +23,7 @@ _insert photo of the body here_
 embout de TPU
 
 # Tail
-piece of the QUEUE
+
 
 pulley and ropes
 
