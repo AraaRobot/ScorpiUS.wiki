@@ -6,6 +6,7 @@ _insert photo of the body here_
 
 **Where are the leg positioned on the body, with what angle**
 
+The body is approximately a rectangle with 3 extensions on each of the long sides (6 in total) for the 6 shoulder servomotors. The 2 middle extensions are pointing straight out. The other 4 extensions are angeled
 
 
 **positioning of electrical components on the body**
