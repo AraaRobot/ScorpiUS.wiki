@@ -1,5 +1,5 @@
 # Overview
-The hexapod is in the shape of a scorpion. The 6 legs and the tail are disposed approximately as the one of a real scorpion. The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine. 
+The hexapod is in the shape of a scorpion. The 6 legs and the tail are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a hexapod, the goal of the robot was to be able to administer medicine efficiently with it's stinger.
 
 ## Body
 _insert photo of the body here_
@@ -30,5 +30,8 @@ pulley and ropes
 base of the tail
 
 marker at the end of the tail to simulate the tool of the hexapod
+
+## Stinger
+The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine.
 
 BOM
