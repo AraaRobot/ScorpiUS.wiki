@@ -27,7 +27,9 @@ This mechanism controls the up and down movements of the leg (movement so the le
 
 _insérer une photo de la trajectoire du pied de la patte comme lros de la presentaiton de mi-session_
 
-Each feet of each legs has a TPU end piece. It increase the grip of the hexapod.
+Each feet of each legs has a TPU end piece. It increase the grip of the hexapod. They are 3D printed with Bambulab TPU 95A HF.
+
+_insérer une photo des embouts de TPU_
 
 # Tail
 
