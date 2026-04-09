@@ -1,18 +1,18 @@
 # Overview
-The hexapod is in the shape of a scorpion. It has 6 legs and a tail. 
+The hexapod is in the shape of a scorpion. The 6 legs and the tail are disposed approximately as the one of a real scorpion. The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine. 
 
 ## Body
 _insert photo of the body here_
 
-**Where are the leg positionned on the body, with what angle**
+**Where are the leg positioned on the body, with what angle**
 
 
 
-**positionning of electrical components on the body**
+**positioning of electrical components on the body**
 
 - For the drive of the motors, it was decided to place it in the middle of the body since all of the 13 motors on the robot have to connect to it, so by placing it in the middle, the average distance between the motors and the drive is reduced which saves us from using extension cords.
 
-- Since the RaspberryPi and the Arduino Mega are the two biggest components on the robot, the team chose to place them one over the other to save space for the other components. The Arduino is placed over the RPi because the RPi is bigger and heavier and the Arduino has a lot of connection to which we wanted to keep an easy access.
+- Since the Raspberry-Pi and the Arduino Mega are the two biggest components on the robot, the team chose to place them one over the other to save space for the other components. The Arduino is placed over the RPi because the RPi is bigger and heavier and the Arduino has a lot of connection to which we wanted to keep an easy access.
 
 
 ## Legs
