@@ -4,9 +4,9 @@ The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the [tail](#T
 # Body
 _insert photo of the body here_
 
-**Where are the leg positioned on the body, with what angle**
+- The body is approximately in a rectangular shape with 3 extensions on each of the long sides (6 in total) for the 6 shoulder servomotors. The 2 middle extensions are pointing straight out. The other 4 extensions are angled 30 degrees outwards.
 
-The body is approximately a rectangle with 3 extensions on each of the long sides (6 in total) for the 6 shoulder servomotors. The 2 middle extensions are pointing straight out. The other 4 extensions are angled 30 degrees outwards.
+- The body is composed of 2 plywood plate for a total thickness of 9 mm. 
 
 
 **positioning of electrical components on the body**
@@ -32,7 +32,7 @@ base of the tail
 
 marker at the end of the tail to simulate the tool of the hexapod
 
-## Stinger
+# Stinger
 The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine.
 
 # BOM
