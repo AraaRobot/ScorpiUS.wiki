@@ -9,7 +9,7 @@ _insert photo of the body here_
 - The body is composed of 2 plywood plate for a total thickness of 9 mm. 
 
 
-**positioning of electrical components on the body**
+## Positioning of electrical components on the body
 
 - For the drive of the motors, it was decided to place it in the middle of the body since all of the 13 motors on the robot have to connect to it, so by placing it in the middle, the average distance between the motors and the drive is reduced which saves us from using extension cords.
 
@@ -17,11 +17,17 @@ _insert photo of the body here_
 
 
 # Legs
-2 servos per legs
-
-4 bar mecanism
-
 embout de TPU
+
+Each leg is motorized by 2 servomotors. The first servomotor is the shoulder, it rotates in the axle perpendicular to the ground. The second servomotor is the knee, it controls the 4 bars mechanism. 
+
+_insérer une photo du mécanisme à 4 barres_
+
+This mechanism controls the up and down movements of the leg (movement so the leg is touching the ground or not). The 4 bars mechanism also help to create a natural up and down movement, contrary to if the feet of the leg was directly attached to the knee servomotor.
+
+_insérer une photo de la trajectoire du pied de la patte comme lros de la presentaiton de mi-session_
+
+Each feet of each legs has a TPU end piece. It increase the grip of the hexapod.
 
 # Tail
 
