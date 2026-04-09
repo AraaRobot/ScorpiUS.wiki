@@ -1,5 +1,5 @@
 # Overview
-The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the tail are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a hexapod, the goal of the robot was to be able to administer medicine efficiently with it's stinger.
+The hexapod is in the shape of a scorpion. The 6 [legsdd](#Legs) and the [tail]() are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a hexapod, the goal of the robot was to be able to administer medicine efficiently with it's stinger.
 
 # Body
 _insert photo of the body here_
