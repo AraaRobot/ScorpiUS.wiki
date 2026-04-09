@@ -31,14 +31,23 @@ Each feet of each legs has a TPU end piece. It increase the grip of the hexapod.
 
 # Tail
 
+## Pieces descriptions
+_Insert Tail Assembly Drawing_
 
-pulley and ropes
+_Insert Table to markdown here with table generator and a .csv from the BOM_
 
-base of the tail
+## Operation mode
 
-marker at the end of the tail to simulate the tool of the hexapod
+The tail has multiple movement transmission that complete each other to make a controlled movement. Here are the transmissions:
+1. The motor under the body moves a 3D printer gear. 
+2. This gear is connected to the double pulley's shaft by a timing belt that matches the gear. 
+3. The pulley has two ropes that goes in different ways. That means that if the motor turns clockwise, the rope at the bottom will tend and the other rope will loosen and inversely. This will make the tail go up or down.
+4. The tail is made like a chain that is stopped on one side at 10 degrees. This makes it easier to assemble and force an initial position.
 
-# Stinger
-The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine.
+## Stinger
+
+The stinger, for security reasons, is a marker compressed by 2 screws to make sure it doesn't move when applying forces. The original idea were to make a tail that can give vaccine or perform other medicine manoeuvre. 
+
+For vaccine and future improvements, a cover could be added. This could also contain a touch sensor, so the tail gives a shot when it senses the human hand.  
 
 # BOM
