@@ -1,7 +1,7 @@
 # Overview
-The hexapod is in the shape of a scorpion. The 6 [legs](Legs) and the tail are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a hexapod, the goal of the robot was to be able to administer medicine efficiently with it's stinger.
+The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the tail are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a hexapod, the goal of the robot was to be able to administer medicine efficiently with it's stinger.
 
-## Body
+# Body
 _insert photo of the body here_
 
 **Where are the leg positioned on the body, with what angle**
@@ -15,14 +15,14 @@ _insert photo of the body here_
 - Since the Raspberry-Pi and the Arduino Mega are the two biggest components on the robot, the team chose to place them one over the other to save space for the other components. The Arduino is placed over the RPi because the RPi is bigger and heavier and the Arduino has a lot of connection to which we wanted to keep an easy access.
 
 
-## Legs
+# Legs
 2 servos per legs
 
 4 bar mecanism
 
 embout de TPU
 
-## Tail
+# Tail
 piece of the QUEUE
 
 pulley and ropes
@@ -34,4 +34,4 @@ marker at the end of the tail to simulate the tool of the hexapod
 ## Stinger
 The stinger of the scorpion is replace by a marker. The functionality of the stinger is yet to be determined, but it could be a medical stinger to administrate medicine.
 
-BOM
+# BOM
