@@ -1,5 +1,5 @@
 # Overview
-Hexapod = scorpion
+The hexapod is in the shape of a scorpion. It has 6 legs and a tail. 
 
 ## Body
 _insert photo of the body here_
