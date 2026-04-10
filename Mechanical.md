@@ -1,6 +1,8 @@
 # Overview
 The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the [tail](#Tail) are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a functional hexapod, the goal of the robot was to be able to administer medicine efficiently with it's [stinger](#Stinger).
 
+All of the solid piece that are 3D printed, are printed with _Bambulab PLA basic_.
+
 # Body
 _insert photo of the body here_
 
@@ -27,7 +29,7 @@ This mechanism controls the up and down movements of the leg (movement so the le
 
 _insérer une photo de la trajectoire du pied de la patte comme lros de la presentaiton de mi-session_
 
-Each feet of each legs has a TPU end piece. It increase the grip of the hexapod. They are 3D printed with Bambulab TPU 95A HF.
+Each feet of each legs has a TPU end piece. It increase the grip of the hexapod. They are 3D printed with _Bambulab TPU 95A HF_.
 
 _insérer une photo des embouts de TPU_
 
