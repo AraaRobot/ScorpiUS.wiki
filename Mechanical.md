@@ -8,7 +8,7 @@ _insert photo of the body here_
 
 - The body is approximately in a rectangular shape with 3 extensions on each of the long sides (6 in total) for the 6 shoulder servomotors and a platform at its back end which will hold the tail. The 2 middle extensions are pointing straight out. The other 4 extensions are angled 30 degrees outwards.
 
-- The body is composed of 2 plywood plate for a total thickness of 9 mm. 
+- The body is composed of 2 plywood plates for a total thickness of 9 mm. The plywood body was chosen because it is cheaper than acrylic or 3D printing in PLA. 
 
 
 ## Positioning of electrical components on the body
