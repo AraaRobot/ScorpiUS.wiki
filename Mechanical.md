@@ -1,7 +1,7 @@
 # Overview
 The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the [tail](#Tail) are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a functional hexapod, the goal of the robot was to be able to administer medicine efficiently with it's [stinger](#Stinger).
 
-All of the solid piece that are 3D printed, are printed with _Bambulab PLA basic_.
+All of the solid parts that are 3D printed, are printed with _Bambulab PLA basic_.
 
 # Body
 _insert photo of the body here_
@@ -53,5 +53,10 @@ The tail has multiple movement transmission that complete each other to make a c
 The stinger, for security reasons, is a marker compressed by 2 screws to make sure it doesn't move when applying forces. The original idea were to make a tail that can give vaccine or perform other medicine manoeuvre. 
 
 For vaccine and future improvements, a cover could be added. This could also contain a touch sensor, so the tail gives a shot when it senses the human hand.  
+
+# CAD
+*SECTION IS NOT COMPLETE*
+The files with all the parts of the hexapod are in the section_________*insert the section where the file are*____________. The numbers of parts that are needed to build the complete hexapod are listed in the [BOM](#BOM) section.
+
 
 # BOM
