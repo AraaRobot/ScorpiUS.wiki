@@ -19,6 +19,8 @@ _insert photo of the body here_
 
 - 3D printed fences are used to lock the Raspberry-Pi's case in place. The Arduino Mega is screwed on a 3D printed plate which is held over the RPi by four pillers.
 
+- The 2 bucks have a case to protect them from all the things that might move (tail, wires, etc.) during the robots movements and to protect their environnement from the heat they produce.
+
 
 
 
