@@ -1,4 +1,4 @@
-<img width="762" height="543" alt="Scorpius_vert" src="https://github.com/user-attachments/assets/d96bf503-dd73-44a9-9479-bae6ccee8a8d" />
+<img width="634.5" height="296.25" alt="Scorpius_vert" src="https://github.com/user-attachments/assets/653e89de-8c0a-4f02-be77-8db021a57efc" />
 
 
 Welcome to the ScorpiUS wiki!
