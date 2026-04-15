@@ -44,7 +44,24 @@ _insérer une photo des embouts de TPU_
 ## Pieces descriptions
 _Insert Tail Assembly Drawing_
 
-_Insert Table to markdown here with table generator and a .csv from the BOM_
+| Item | Quantity | Name               |
+|------|----------|--------------------|
+| 1    | 1        | First_Part         |
+| 2    | 5        | Middle_Parts       |
+| 3    | 1        | Dart               |
+| 4    | 1        | Last_Middle_Part   |
+| 5    | 1        | Base V2            |
+| 6    | 1        | Pulley             |
+| 7    | 1        | Tail_Rod           |
+| 8    | 2        | Rod_Fasteners      |
+| 9    | 1        | Body               |
+| 10   | 1        | Shaft_Motor_V2     |
+| 11   | 1        | Servo_Motor_MG996R |
+| 12   | 2        | Pulley_Motor       |
+| 13   | 1        | Support_Servo_Tail |
+| 14   | 1        | arm_round          |
+| 15   | 1        | Timing_Belt        |
+
 
 ## Operation mode
 
