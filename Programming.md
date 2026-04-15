@@ -71,12 +71,12 @@ source ~/scorpius_ws/install/setup.bash #Change the path if you used a different
 All the current nodes are listed below :
 | Node | Location |
 | ---- | -------- |
-| [Communication](###Communicationnode) | Raspberry Pi 5 |
-| [GUI](###GUInode) | Laptop |
-| [Tele-operation](###Teleopnode) | Raspberry Pi 5 |
-| [Joystick](###Joynodes) | Laptop |
-| [Input sim](###Inputsimulationnode) | Laptop |
-| [ROS-TCP-Endpoint](###ROS-TCP-Endpoint) | Laptop |
+| [Communication](#communication-node) | Raspberry Pi 5 |
+| [GUI](#GUI-node) | Laptop |
+| [Tele-operation](#Teleop-node) | Raspberry Pi 5 |
+| [Joystick](#Joy-nodes) | Laptop |
+| [Input sim](#Input-simulation-node) | Laptop |
+| [ROS-TCP-Endpoint](#ROS-TCP-Endpoint) | Laptop |
 
 ### Communication node
 This node is responsible for communication with the Arduino. It's a python based node running PySerial. 
