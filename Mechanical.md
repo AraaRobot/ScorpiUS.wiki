@@ -10,6 +10,51 @@ _insert photo of the body here_
 
 - The body is composed of 2 plywood plates for a total thickness of 9 mm. The plywood body was chosen because it is cheaper than acrylic or 3D printing in PLA. 
 
+| Item | Name                                  | Quantity |
+|------|---------------------------------------|----------|
+| 1    | Frame                                 | 1        |
+| 2    | Servo_Motor_MG996R                    | 16       |
+| 3    | Shoulder_under_V2.2                   | 6        |
+| 4    | Shoulder_V2.2                         | 6        |
+| 5    | arm_2pad                              | 6        |
+| 6    | Pivot_pyramid_V1                      | 12       |
+| 7    | Pivo_shoulder_V2                      | 6        |
+| 8    | L_Servo V2                            | 6        |
+| 9    | L_front V2                            | 6        |
+| 10   | L_back V2                             | 12       |
+| 11   | Rubber_feet_V2                        | 6        |
+| 12   | Tibia_V2                              | 6        |
+| 13   | Triangle_V2                           | 12       |
+| 14   | arm_round                             | 8        |
+| 15   | Spacer_V2                             | 6        |
+| 16   | Pivot_base_V2                         | 6        |
+| 17   | Pi_fence                              | 3        |
+| 18   | Rasberry-Pi                           | 1        |
+| 19   | Drive_Servo                           | 1        |
+| 20   | Small_Pi_fence                        | 1        |
+| 21   | Small_buck_converter                  | 1        |
+| 22   | Protection_big_buck_converter         | 1        |
+| 23   | Protection_small_buck_converter       | 1        |
+| 24   | Arduino_support_V2                    | 4        |
+| 25   | Arduino_platform                      | 1        |
+| 26   | Arduino_Mega                          | 1        |
+| 27   | Base_V2                               | 2        |
+| 28   | Support_Servo_Tail                    | 2        |
+| 29   | D_shaft                               | 1        |
+| 30   | Pulley_Motor                          | 4        |
+| 31   | Shaft_Motor_V2                        | 2        |
+| 32   | Pulley                                | 2        |
+| 33   | First_Part                            | 1        |
+| 34   | Middle_Parts                          | 4        |
+| 35   | Dart                                  | 1        |
+| 36   | Last_Middle_Part                      | 1        |
+| 37   | Tail_Rod                              | 1        |
+| 38   | Rod_Fasteners                         | 2        |
+| 39   | Body                                  | 1        |
+| 40   | Timing_Belt                           | 1        |
+| 41   | Protection_second_big_buck _converter | 1        |
+
+
 
 ## Positioning of electrical components on the body
 
