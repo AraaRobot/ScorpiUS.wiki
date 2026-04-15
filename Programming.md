@@ -158,7 +158,10 @@ This tab shows live inputs from the controller by subscribing to scorpius/joy. I
 This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and jitter.
 
 ### Teleop node
-This node is responsible for calculating the servo positions using the controller inputs
+This node is responsible for calculating the servomotos angles using the controller inputs.
+
+Two topics are published by this node:
+
 
 ### Joy nodes
 These nodes handle the controllers. 
