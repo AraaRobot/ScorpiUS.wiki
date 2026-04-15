@@ -155,13 +155,71 @@ This tab shows live inputs from the controller by subscribing to scorpius/joy. I
 
 **Serial tab**:
 
-This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, arduino health and jitter.
+This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, Arduino health and jitter.
 
-### Teleop node
-This node is responsible for calculating the servomotos angles using the controller inputs.
+### Teleop node:
+This node is responsible for calculating the servomotors angles using the controller inputs in tele-operations.
 
-Two topics are published by this node:
+#### Outputs:
+Two topics are published by this node. The first one is scorpius/teleop, has a message named ServoAngles and is responsible of publishing the next angles the 12 servomotors should take. The second one is scorpius/Step, which is responsible of sharing the step in millimeters each hexapod leg should make while walking. The step is only shown in the GUI to keep track of it since it is modifiable, its use is in the calculations of the angles in the teleop node. For further comprehension of the angles sent by the teleop node, the ServoAngles message goes as follow:
 
+| Variable | Type |
+| -------- | - |
+| vert_a | float32 |
+| vert_b | float32 |
+| vert_c | float32 |
+| vert_d | float32 |
+| vert_e | float32 |
+| vert_f | float32 |
+| horiz_a | float32 |
+| horiz_b | float32 |
+| horiz_c | float32 |
+| horiz_d | float32 |
+| horiz_e | float32 |
+| horiz_f | float32 |
+
+Each leg has a vertical servomotor, which moves the leg up or down, and a horizontal servomotor, whose job is to rotate the leg forward or backward. The leg A is set to be the first leg left of the hexapod head (front) and the rest in alphabetical order goes counterclockwise. In the teleop node, these values are stored the in the class HexapodAngles and HexapodLegAngles which are also responsible of calculating the interpolation of these angles.
+
+#### Inputs
+The teleop node is subscribed to the topic scorpius/joy and interprets the message Joy to modify its parameters:
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| input vector | Vector2* | Values x and y defining the direction of the hexapod |
+| speed | float | Value in positions/seconds the hexapod follows | 
+| step | float | Value in millimeters that determines the linear step taken on the ground by the hexapod legs |
+
+> *Note:* *The Vector2 class is defined in the project and contains two floats (x and y) with basic 2D vector operations.
+
+The input vector contains the horizontal and vertical values of the left joystick of the controller and is normalized as a protection. The speed is capped by a minimum and a maximum value, it changes in this range depending on the analog right trigger on the controller (R2). The speed is also capped by a minimum and a maximum value, but stays the same until it is incremented of decremented by STEP_CHANGE using the cross button on the left of the controller (up to increment, down to decrement). The default step value is 100 mm.
+
+#### Logic:
+The difference between a 12 servomotors and a 18 servomotors hexapod is that with three degrees of freedom per leg, the hexapod can go in every direction. With 2 servomotors per leg, the leg can only touch the ground doing an arc, which implies a small amount of perpendicular slippage:
+
+<img width="230" height="280" alt="image" src="https://github.com/user-attachments/assets/cab9d88b-d485-4b7b-98dc-2a5d32028fe2" />
+
+To counter this slipping, the hexapod simply takes a smaller step.
+
+The hexapod move using the Tripod gait walking logic, where 3 legs move at once while the 3 left support the body. This is the fastest moving strategy and the easiest to implement. To do so, the walk can be decomposed in 4 modular stages which makes it possible the go forward, backward, turn right and turn left:
+
+<img width="800" height="187" alt="image" src="https://github.com/user-attachments/assets/576e736f-77ed-43ea-a5a3-68b840a25231" />
+
+The logic goes as follow: the next target position (walking stage) is set based on the input vector and we simply interpolate between the current angles and the target angles of the servomotors. To make the steps more natural, the interpolation of the vertical servomotors, is a modular power function. To turn left or right, the middle leg turns in the same direction of its two neighbors.
+
+A variable named position_count defines the amount of positions between two waking stages. The teleop node then uses the speed to determine the time between each interpolated position shared.The ServoAngles message is published at a fixed OUTPUT_RATE to avoid recreating timers, but is only modified when the period is done.
+
+#### Calculating the target angles (walking stage position angles)
+The vertical servomotors have a set up angle and down angle value and switch in between those to define when they touch the ground (down angle) and when they are in the air (up angle).
+
+The angle of the input vector tells the direction the hexapod needs to follow. When it is sufficiently close to 90° or -90°, the hexapod goes directly in the direction given and thus, the servomotors need an offset angle from their neutral position before taking their step. The input vector interpretation is illustrated in the following image where each movement state has a modular span of approximately 90°.
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/600c2866-0205-4b1b-855e-f2a41a38c550" />
+
+The horizontal servomotors angles depend on the movement state. If the hexapod goes forward or backward, they need to set their neutral position with an offset perpendicular to the direction to go. This offset is named target_angle in the teleop node. If the hexapod is turning left or right, there is no notion of direction and the offset is then set to zero, making all horizontal servo start their step in their absolute neutral angle.
+
+Then a step angle is calculated as the angle span a leg has to make to linearly travel the step defined earlier. This step angle is divided by two and added to or subtracted from the neutral position, making the positions where the legs are stepped forward or backward. 
+
+> *Note:* Please see code for further mathematical comprehension.
 
 ### Joy nodes
 These nodes handle the controllers. 
