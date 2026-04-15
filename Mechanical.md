@@ -101,7 +101,7 @@ _insérer une photo des embouts de TPU_
 | 5    | Base V2            | 1        |
 | 6    | Pulley             | 1        |
 | 7    | Tail_Rod           | 1        |
-| 8    | Rod_Fasteners      | 2        |
+| 8    | Bearings           | 2        |
 | 9    | Body               | 1        |
 | 10   | Shaft_Motor_V2     | 1        |
 | 11   | Servo_Motor_MG996R | 1        |
