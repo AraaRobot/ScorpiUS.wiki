@@ -267,7 +267,26 @@ Response:
 This node needs to be launched as a supplement and simulates changes in the inputs. It is a simple node that mainly modifies the input vector. To do so, it publishes on the topic scorpius/joy in the message Joy new normalized float vector values of x and y. 
 
 ### ROS-TCP-Endpoint
-The project is linked to a Unity real-time simulation and requires this endpoint from the [ROS-TCP-Endpoint repository](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) to permits the simulation to read the message ServoAngles of the scorpius/teleop topic and copy the angles read. 
+The project is linked to a [Unity real-time simulation](#3D-simulation) and requires this endpoint from the [ROS-TCP-Endpoint repository](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) to permits the simulation to read the message ServoAngles of the scorpius/teleop topic and copy the angles read. 
+
+## 3D simulation
+The sub-module scorpius_tcp contains the 3D simulation made with Unity and scripts written in C#. This real-time simulation has a simple scene composed of a physical hexapod, a ground platform, a moving camera and a solar light. The hexapod is made out of multiple bodies linked with joints. Each leg has 2 scripts serving as servomotors and making the same vertical and horizontal movement as the physical hexapod robot. Another script has the same role as the Arduino as to distribute the 12 servomotor angles. A manager also has a ROS Connection script that handles the WiFi connection with ROS2 and a Subscriber script which transmit the received angles to the Arduino script. 
+
+To communicate with the teleop ROS2 node, unity requires the package [ROS-TCP-Connector](https://github.com/Unity-Technologies/ROS-TCP-Connector) and ROS2 needs the [ROS-TCP-Endpoint](#ROS-TCP-Endpoint) node.
+
+### Requirements
+To run the simulation the following are necessary:
+- Unity (the simulation run directly in the Unity editor to make it more modular).
+- The [ROS-TCP-Connector](https://github.com/Unity-Technologies/ROS-TCP-Connector) package of the [Unity-Robotics-Hub](https://github.com/Unity-Technologies/Unity-Robotics-Hub) installed in Unity.
+
+### Running the simulation
+1) Open the project in the Unity editor.
+2) Ensure the messages are correctly built in the Robotics window.
+3) Ensure the Ros IP address and the Ros port of the ROS Connection script are matching the [ROS-TCP-Endpoint node](#ROS-TCP-Endpoint) launch file.
+4) Connect an input entry (Bluetooth controller or [Input simulation node](#Input-simulation-node))
+5) Run the simulation (it should connect immediately and read the incoming ServoAngles message) 
+
+The hexapod should copy the angles received in the ServoAngles message.
 
 # Microcontroller
 
