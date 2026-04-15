@@ -42,8 +42,9 @@ _insérer une photo des embouts de TPU_
 # Tail
 
 ## Pieces descriptions
+### Tail drawing
 _Insert Tail Assembly Drawing_
-
+### BOM
 | Item | Name               | Quantity |
 |------|--------------------|----------|
 | 1    | First_Part         | 1        |
