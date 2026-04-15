@@ -199,7 +199,7 @@ The teleop node is subscribed to the topic scorpius/joy and interprets the messa
 | speed | float | Value in positions/seconds the hexapod follows | 
 | step | float | Value in millimeters that determines the linear step taken on the ground by the hexapod legs |
 
-> *Note:* *The Vector2 class is defined in the project and contains two floats (x and y) with basic 2D vector operations.
+> *The Vector2 class is defined in the project and contains two floats (x and y) with basic 2D vector operations.
 
 The input vector contains the horizontal and vertical values of the left joystick of the controller and is normalized as a protection. The speed is capped by a minimum and a maximum value, it changes in this range depending on the analog right trigger on the controller (R2). The speed is also capped by a minimum and a maximum value, but stays the same until it is incremented or decremented by STEP_CHANGE using the cross button on the left of the controller (up to increment, down to decrement). The default step value is 100 mm.
 
