@@ -88,7 +88,7 @@ _insérer une photo des embouts de TPU_
 
 ## Pieces descriptions
 ### Tail drawing
-<img width="526" height="778" alt="image" src="https://github.com/user-attachments/assets/5407199d-16cc-4242-9107-b2191299f5ad" />
+
 ### BOM
 | Item | Name               | Quantity |
 |------|--------------------|----------|
