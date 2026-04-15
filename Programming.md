@@ -71,12 +71,12 @@ source ~/scorpius_ws/install/setup.bash #Change the path if you used a different
 All the current nodes are listed below :
 | Node | Location |
 | ---- | -------- |
-| [Joystick](#Communication-Protocol) | Laptop |
-| [GUI](#Communication-Protocol) | Laptop |
-| [Input sim](#Communication-Protocol) | Laptop |
-| [ROS-TCP-Endpoint](#Communication-Protocol) | Laptop |
-| [Communication](#Communication-Protocol) | Raspberry Pi 5 |
-| [Tele-operation](#Communication-Protocol) | Raspberry Pi 5 |
+| [Communication](### Communication node) | Raspberry Pi 5 |
+| [GUI](### GUI node | Laptop |
+| [Tele-operation](### Teleop node) | Raspberry Pi 5 |
+| [Joystick](### Joy nodes) | Laptop |
+| [Input sim](### Input simulation node) | Laptop |
+| [ROS-TCP-Endpoint](### ROS-TCP-Endpoint) | Laptop |
 
 ### Communication node
 This node is responsible for communication with the Arduino. It's a python based node running PySerial. 
@@ -167,7 +167,7 @@ This tab shows live inputs from the controller by subscribing to scorpius/joy. I
 
 This tab is used for controlling the communication node. From the widget, you can request available ports, connect to your desired port and see live status update on port health, Arduino health and jitter.
 
-### Teleop node:
+### Teleop node
 This node is responsible for calculating the servomotors angles using the controller inputs in tele-operations.
 
 #### Outputs:
@@ -261,6 +261,11 @@ Response:
 | response | string | Normal log response |
 | deadzone | float32 | Deadzone value |
 
+### Input simulation node
+This node needs to be launched as a supplement and simulates changes in the inputs. It is a simple node that mainly modifies the input vector. To do so, it publishes on the topic scorpius/joy in the message Joy new normalized float vector values of x and y. 
+
+### ROS-TCP-Endpoint
+The project is linked to a Unity real-time simulation and requires this endpoint to permits the simulation to read the message ServoAngles of the scorpius/teleop topic and copy the angles read. 
 
 # Microcontroller
 
