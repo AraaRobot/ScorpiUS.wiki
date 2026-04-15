@@ -265,7 +265,7 @@ Response:
 This node needs to be launched as a supplement and simulates changes in the inputs. It is a simple node that mainly modifies the input vector. To do so, it publishes on the topic scorpius/joy in the message Joy new normalized float vector values of x and y. 
 
 ### ROS-TCP-Endpoint
-The project is linked to a Unity real-time simulation and requires this endpoint to permits the simulation to read the message ServoAngles of the scorpius/teleop topic and copy the angles read. 
+The project is linked to a Unity real-time simulation and requires this endpoint from the [ROS-TCP-Endpoint repository](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) to permits the simulation to read the message ServoAngles of the scorpius/teleop topic and copy the angles read. 
 
 # Microcontroller
 
