@@ -78,6 +78,8 @@ All the current nodes are listed below :
 | [Input sim](#Input-simulation-node) | Laptop |
 | [ROS-TCP-Endpoint](#ROS-TCP-Endpoint) | Laptop |
 
+The launcher handling the laptop nodes is referred as *base* while the launcher handling the Raspberry Pi 5 is referred as *main*.
+
 ### Communication node
 This node is responsible for communication with the Arduino. It's a python based node running PySerial. 
 It's using the [Communication Protocol](#Communication-Protocol) described lower.
