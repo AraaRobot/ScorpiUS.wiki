@@ -10,6 +10,8 @@ _insert photo of the body here_
 
 - The body is composed of 2 plywood plates for a total thickness of 9 mm. The plywood body was chosen because it is cheaper than acrylic or 3D printing in PLA. 
 
+###BOM
+
 | Item | Name                                  | Quantity |
 |------|---------------------------------------|----------|
 | 1    | Frame                                 | 1        |
