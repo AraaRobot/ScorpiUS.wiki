@@ -44,24 +44,23 @@ _insérer une photo des embouts de TPU_
 ## Pieces descriptions
 _Insert Tail Assembly Drawing_
 
-| Item | Quantity | Name               |
-|------|----------|--------------------|
-| 1    | 1        | First_Part         |
-| 2    | 5        | Middle_Parts       |
-| 3    | 1        | Dart               |
-| 4    | 1        | Last_Middle_Part   |
-| 5    | 1        | Base V2            |
-| 6    | 1        | Pulley             |
-| 7    | 1        | Tail_Rod           |
-| 8    | 2        | Rod_Fasteners      |
-| 9    | 1        | Body               |
-| 10   | 1        | Shaft_Motor_V2     |
-| 11   | 1        | Servo_Motor_MG996R |
-| 12   | 2        | Pulley_Motor       |
-| 13   | 1        | Support_Servo_Tail |
-| 14   | 1        | arm_round          |
-| 15   | 1        | Timing_Belt        |
-
+| Item | Name               | Quantity |
+|------|--------------------|----------|
+| 1    | First_Part         | 1        |
+| 2    | Middle_Parts       | 5        |
+| 3    | Dart               | 1        |
+| 4    | Last_Middle_Part   | 1        |
+| 5    | Base V2            | 1        |
+| 6    | Pulley             | 1        |
+| 7    | Tail_Rod           | 1        |
+| 8    | Rod_Fasteners      | 2        |
+| 9    | Body               | 1        |
+| 10   | Shaft_Motor_V2     | 1        |
+| 11   | Servo_Motor_MG996R | 1        |
+| 12   | Pulley_Motor       | 2        |
+| 13   | Support_Servo_Tail | 1        |
+| 14   | arm_round          | 1        |
+| 15   | Timing_Belt        | 1        |
 
 ## Operation mode
 
