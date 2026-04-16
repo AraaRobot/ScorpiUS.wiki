@@ -6,5 +6,5 @@ This wiki is all the documentation you need to recreate the the base of the robo
 
 You can see everything you need to get started with the links for everything on the right!
 
-This hexapod can be much more upgraded to do things that can be useful for a lot of things.
+This hexapod can be much more upgraded to do things that can be useful for a lot of things. Let you creativity go and impress everyone!
 
