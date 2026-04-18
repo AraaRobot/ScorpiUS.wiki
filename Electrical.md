@@ -1,8 +1,17 @@
-# Welcome to the electrical documentation !
+# Overview
 
 In this page, you'll see how everything wires together, from the Raspberry Pi 5 to each servomotor. You'll find a list of the components with links of the shop where they were bought. Some specifications were also added for each component.
 
-## Electrical circuit
+## Table of content
+
+[Electrical circuit and main components](https://github.com/AraaRobot/ScorpiUS/wiki/Electrical#electrical-circuit-and-main-components)
+
+[Other components](https://github.com/AraaRobot/ScorpiUS/wiki/Electrical#other-components)
+
+[Important notes](https://github.com/AraaRobot/ScorpiUS/wiki/Electrical#important-notes)
+
+
+## Electrical circuit and main components
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/8c6e1aaf-2ec0-4852-ae8a-d981003425ba" />
 
