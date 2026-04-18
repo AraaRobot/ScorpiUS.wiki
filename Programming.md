@@ -335,7 +335,7 @@ COMMAND 0x00
 
     To: Arduino
 
-    Content: 12 bytes representing servo angles
+    Content: 13 bytes representing servo angles
 
 
 INFO 0x01
