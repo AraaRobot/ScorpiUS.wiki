@@ -62,4 +62,4 @@ We were planning on using a LiPo 3S 5000 mAh battery as a power source for our p
 
 ### PCB
 
-We recommend trying to make a custom PCB that regroups the microcontroller, the PCA9685 chip and the buck converters as a way to save even more space on the robot. It would also reduce the amount of wires. Although, be sure to know what you're doing beforehand.
+We recommend trying to make a custom PCB that regroups the microcontroller, the PCA9685 chip and the buck converters as a way to save even more space on the robot. It would also reduce the amount of wires. Although, be sure to know what you're doing beforehand and remember to add the appropriate protections.
