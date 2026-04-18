@@ -2,10 +2,17 @@
 
 <img width="634.5" height="296.25" alt="Scorpius_vert" src="https://github.com/user-attachments/assets/653e89de-8c0a-4f02-be77-8db021a57efc" />
 
+In this wiki, you'll find everything you need to recreate the whole project from the body to the tail, the whole source code and the required electronic components.
 
-This wiki is all the documentation you need to recreate the the base of the robot scorpion. This scorpion can do a lot of things, but the inspiration to do a scorpion is to help the sick people. The end of the tail could be replaced by a vaccin or a medecine dispenser. 
+Right now, it has the ability to go in a straight path (forward and backward), turn around (both left and right) and even move its tail!
+ 
+This hexapod was done in the span of 4 months, but it can still be upgraded a lot. Let you creativity go and impress everyone by improving on it!
 
-You can see everything you need to get started with the links for everything on the right!
+## Links
 
-This hexapod can be much more upgraded to do things that can be useful for a lot of things. Let you creativity go and impress everyone!
+[See mechanical documentation](https://github.com/AraaRobot/ScorpiUS/wiki/Mechanical)
+
+[See source code documentation](https://github.com/AraaRobot/ScorpiUS/wiki/Programming)
+
+[See electrical documentation](https://github.com/AraaRobot/ScorpiUS/wiki/Electrical)
 
