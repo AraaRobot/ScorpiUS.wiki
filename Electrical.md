@@ -42,15 +42,22 @@ In this page, you'll see how everything wires together, from the Raspberry Pi 5 
 ## Other components:
 
 ### Servomotor MG996R
+
+Servomotors used in our project, if you intend to either size them down or up, make sure they are still strong enough to lift the whole body and that they don't consume more current than the bucks can give. It'll save you a ton of debugging and headaches.
+
 [Datasheet](https://github.com/user-attachments/files/26846032/MG996R.pdf)
 
 [Buy from PiShop](https://www.pishop.ca/product/mg996r-high-torque-servo/)
 
 ### Jack-to-wire terminal
 
+Used between our power supply and the power rails of the robot.
+
 [Buy from Amazon](https://www.amazon.ca/-/fr/gp/product/B07MQTCZBG?smid=A33YL1HODFD2CL&psc=1)
 
 ### Interruptor for servos power rail
+
+This interruptor was added as a way to separate the servos and Raspberry Pi 5 power rail. If the servos had any problem, we could shut them down alone and keep the Pi running for logs and debug.
 
 [Buy from Amazon](https://www.amazon.ca/-/fr/QTEATAK-interrupteurs-bascule-positions-encliquetables/dp/B07Y1GDRQG?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=TDVXFIU8FFMM&dib=eyJ2IjoiMSJ9.viTTsLVGfq8z2eHRAjMk4P9kPn6A0aOUV4NFBwlfXqDstB3nIDPpZla_Ht2LfnDBNyg4AIsXFYf5z8eKq4DKzRcnpSGvEXpbNjh0EOgkZmf1_5RZbgxFG417ysLJ6a8IScr889oaYysNm2hEKdKIr6Amc3ajgVnQw1xIa8XX10On47I4JHfoAoJ-YysdBnqaeO-mtTGggPrzc0Jy5oecDWPgI0Qw6saVpD35v5nVA9-IecxnzWPb6UvAbJvuuqk3y2d-ivit-t1RVeLeLKk99P3LsmHNiHsyA2K-ugoW83M._YfecLKK-HM-PSykYU7FKKCtpz7XhQP81pRuZ7oMLEA&dib_tag=se&keywords=interruptor+switch&qid=1776475482&sprefix=interruptor+switch%2Caps%2C158&sr=8-21)
 
@@ -58,7 +65,7 @@ In this page, you'll see how everything wires together, from the Raspberry Pi 5 
 
 ### Source
 
-We were planning on using a LiPo 3S 5000 mAh battery as a power source for our project. Due to lack of time, it couldn't be sized and ordered on time. We currently use a computer power supply (12V / 12A) as a source. If you plan on using one, be sure to test everything properly before as it hasn't been done yet. Everything should be ok, but better be careful than sorry !
+We were planning on using a LiPo 3S 5000 mAh 50C battery as a power source for our project. Due to lack of time, it couldn't be sized and ordered on time. We currently use a computer power supply (12V / 12A) as a source. If you plan on using one, be sure to test everything properly before as it hasn't been done yet. Everything should be ok, but better be careful than sorry !
 
 ### PCB
 
