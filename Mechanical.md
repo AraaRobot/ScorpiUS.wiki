@@ -91,7 +91,7 @@ _insert photo of the body here_
 | 12   | Triangle_V2         | 2        |
 | 13   | arm_round           | 1        |
 | 14   | Spacer_V2           | 1        |
-
+<img width="345" height="385" alt="image" src="https://github.com/user-attachments/assets/836161ed-dfe3-4540-98b3-eeceb28b3f0c" />
 
 Each leg is motorized by 2 servomotors. The first servomotor is the shoulder, it rotates in the axle perpendicular to the ground. The second servomotor is the knee, it controls the 4 bars mechanism. 
 
@@ -129,8 +129,6 @@ The TPU version offer little grip and the silicone version offer a greater grip 
 | 13   | Support_Servo_Tail | 1        |
 | 14   | arm_round          | 1        |
 | 15   | Timing_Belt        | 1        |
-<img width="345" height="385" alt="image" src="https://github.com/user-attachments/assets/836161ed-dfe3-4540-98b3-eeceb28b3f0c" />
-
 
 ## Operation mode
 
