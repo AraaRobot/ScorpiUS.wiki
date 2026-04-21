@@ -14,7 +14,7 @@ Right now, our scorpion has the ability to go in a straight path (forward and ba
  
 This hexapod was done in the span of 4 months by our team, but it can still be upgraded a lot. So let you creativity go and impress everyone by making it even better !
 
-<img width="805" height="639" alt="image" src="https://github.com/user-attachments/assets/05c5cd97-139d-4f29-8e01-3b23551277dd" />
+<img width="400" height="320" alt="image" src="https://github.com/user-attachments/assets/05c5cd97-139d-4f29-8e01-3b23551277dd" />
 
 
 ## Links
