@@ -1,7 +1,9 @@
 # Overview
 The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the [tail](#Tail) are disposed approximately as the one of a real scorpion. Even if the scope of the project, at this stage of development, was to build a functional hexapod, the goal of the robot was to be able to administer medicine efficiently with it's [stinger](#Stinger).
+<img width="696" height="566" alt="image" src="https://github.com/user-attachments/assets/906752ff-3d1f-4979-9900-81c69f01f83e" />
 
-All of the solid parts that are 3D printed, are printed with _Bambulab PLA basic_.
+
+All of the *SOLID* parts that are 3D printed, are printed with _Bambulab PLA basic_.
 
 # Body
 <img width="427" height="314" alt="image" src="https://github.com/user-attachments/assets/ea85e9a4-8b49-4d2a-a411-04eee519eaad" />
