@@ -54,11 +54,11 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
 We recommend using the official [Pi Imager](https://www.raspberrypi.com/software/) for this. Launch the app, then select "Other general-purpose OS".
 
-<img width="1194" height="676" alt="first_page" src="https://github.com/user-attachments/assets/756b3dd3-1b07-45a5-8851-f34514e0c3af" />
+<img width="1194" height="700" alt="first_page" src="https://github.com/user-attachments/assets/756b3dd3-1b07-45a5-8851-f34514e0c3af" />
 
 You can then select the "Ubuntu" option. Finally, choose between these 2 options:
 
-<img width="1194" height="676" alt="second_page" src="https://github.com/user-attachments/assets/1b557d61-6c7c-464e-a9b9-0aad111bb95d" />
+<img width="1194" height="700" alt="second_page" src="https://github.com/user-attachments/assets/1b557d61-6c7c-464e-a9b9-0aad111bb95d" />
 
 The Ubuntu Desktop 24.04 LTS option will allow you to use the RPi 5 with the usual desktop interface. If you plan to use the Pi as a computer, we recommend this option.
 
