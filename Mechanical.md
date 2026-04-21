@@ -4,7 +4,7 @@ The hexapod is in the shape of a scorpion. The 6 [legs](#Legs) and the [tail](#T
 All of the solid parts that are 3D printed, are printed with _Bambulab PLA basic_.
 
 # Body
-_insert photo of the body here_
+<img width="427" height="314" alt="image" src="https://github.com/user-attachments/assets/ea85e9a4-8b49-4d2a-a411-04eee519eaad" />
 
 - The body is approximately in a rectangular shape with 3 extensions on each of the long sides (6 in total) for the 6 shoulder servomotors and a platform at its back end which will hold the tail. The 2 middle extensions are pointing straight out. The other 4 extensions are angled 30 degrees outwards.
 
