@@ -49,10 +49,9 @@ colcon build --symlink-install --cmake-args -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 >Having trouble building the code? Code that previously worked no longer does? Try cleaning your workspace by deleting your build/, install/ and log/ folders. This allows Colcon to do a full rebuild instead of only rebuilding changes.
 
 
-
 ### Setting up the Pi
 
-We recommend using the official [Pi Imager](https://www.raspberrypi.com/software/) for this. Launch the app, then select "Other general-purpose OS".
+We recommend using the official [Pi Imager](https://www.raspberrypi.com/software/) for this. Launch the app, select your Raspberry Pi, then select "Other general-purpose OS".
 
 <img width="1194" height="700" alt="first_page" src="https://github.com/user-attachments/assets/756b3dd3-1b07-45a5-8851-f34514e0c3af" />
 
@@ -65,6 +64,8 @@ The Ubuntu Desktop 24.04 LTS option will allow you to use the RPi 5 with the usu
 For this project, we used the Ubuntu Server 24.04 LTS option. Since we knew the Pi would be only on the robot and the GUI ran on a personal laptop, we didn't need anything else.
 
 Choose according to your needs, either will work perfectly thanks to ROS 2.
+
+Finally, select your SD card and finish the flash.
 
 For the rest of the setup, follow the previous [laptop setup](https://github.com/AraaRobot/ScorpiUS/wiki/Programming#setup) section and the following [environment variables](https://github.com/AraaRobot/ScorpiUS/wiki/Programming#environment-variables).
 
