@@ -72,19 +72,19 @@ _insert photo of the body here_
 
 
 # Legs
-embout de TPU
+<img width="478" height="538" alt="image" src="https://github.com/user-attachments/assets/eb451180-86bd-48b1-adb6-b858221fca00" />
 
 Each leg is motorized by 2 servomotors. The first servomotor is the shoulder, it rotates in the axle perpendicular to the ground. The second servomotor is the knee, it controls the 4 bars mechanism. 
 
-_insérer une photo du mécanisme à 4 barres_
+This 4 bar mechanism controls the uplift and downlift movements of the leg (movement that the leg does for touching the ground or not). The 4 bars mechanism also help to create a natural up and down movement, contrary to the alternative where the feet of the leg was directly attached to the knee servomotor (the circular movement would follow a arc with a greater radius).
 
-This mechanism controls the up and down movements of the leg (movement so the leg is touching the ground or not). The 4 bars mechanism also help to create a natural up and down movement, contrary to if the feet of the leg was directly attached to the knee servomotor.
-
-_insérer une photo de la trajectoire du pied de la patte comme lros de la presentaiton de mi-session_
+<img width="390" height="372" alt="image" src="https://github.com/user-attachments/assets/d4f1dc7e-c781-4f66-9efd-cb46f1f37d1c" />
 
 Each feet of each legs has a TPU end piece. It increase the grip of the hexapod. They are 3D printed with _Bambulab TPU 95A HF_.
+There is also a variant in a diffrent material : silicone. The end piece in silicone is made with a mold printed in PLA.
+The TPU version offer little grip and the silicone version offer a greater grip on the ground.
 
-_insérer une photo des embouts de TPU_
+<img width="362" height="259" alt="image" src="https://github.com/user-attachments/assets/c8f4d6cd-c108-4f58-a10b-94872a1c2634" />
 
 # Tail
 
