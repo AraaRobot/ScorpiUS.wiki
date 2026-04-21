@@ -147,6 +147,3 @@ For vaccine and future improvements, a cover could be added. This could also con
 # CAD
 *SECTION IS NOT COMPLETE*
 The files with all the parts of the hexapod are in the section_________*insert the section where the file are*____________. The numbers of parts that are needed to build the complete hexapod are listed in the [BOM](#BOM) section.
-
-
-# BOM
