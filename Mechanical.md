@@ -74,6 +74,25 @@ _insert photo of the body here_
 # Legs
 <img width="478" height="538" alt="image" src="https://github.com/user-attachments/assets/eb451180-86bd-48b1-adb6-b858221fca00" />
 
+### BOM
+| Item | Name                | Quantity |
+|------|---------------------|----------|
+| 1    | Servo_Motor_MG996R  | 1        |
+| 2    | Shoulder_under_V2.2 | 1        |
+| 3    | Shoulder_V2.2       | 1        |
+| 4    | arm_2pad            | 1        |
+| 5    | Pivot_pyramid_V1    | 2        |
+| 6    | Pivo_shoulder_V2    | 1        |
+| 7    | L_Servo V2          | 1        |
+| 8    | L_front V2          | 1        |
+| 9    | L_back V2           | 2        |
+| 10   | Rubber_feet_V2      | 1        |
+| 11   | Tibia_V2            | 1        |
+| 12   | Triangle_V2         | 2        |
+| 13   | arm_round           | 1        |
+| 14   | Spacer_V2           | 1        |
+
+
 Each leg is motorized by 2 servomotors. The first servomotor is the shoulder, it rotates in the axle perpendicular to the ground. The second servomotor is the knee, it controls the 4 bars mechanism. 
 
 This 4 bar mechanism controls the uplift and downlift movements of the leg (movement that the leg does for touching the ground or not). The 4 bars mechanism also help to create a natural up and down movement, contrary to the alternative where the feet of the leg was directly attached to the knee servomotor (the circular movement would follow a arc with a greater radius).
@@ -110,6 +129,8 @@ The TPU version offer little grip and the silicone version offer a greater grip 
 | 13   | Support_Servo_Tail | 1        |
 | 14   | arm_round          | 1        |
 | 15   | Timing_Belt        | 1        |
+<img width="345" height="385" alt="image" src="https://github.com/user-attachments/assets/836161ed-dfe3-4540-98b3-eeceb28b3f0c" />
+
 
 ## Operation mode
 
