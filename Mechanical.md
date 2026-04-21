@@ -147,5 +147,6 @@ The stinger, for security reasons, is a marker compressed by 2 screws to make su
 For vaccine and future improvements, a cover could be added. This could also contain a touch sensor, so the tail gives a shot when it senses the human hand.  
 
 # CAD
-*SECTION IS NOT COMPLETE*
-The files with all the parts of the hexapod are in the section_________*insert the section where the file are*____________. The numbers of parts that are needed to build the complete hexapod are listed in the [BOM](#BOM) section.
+The files with all the parts of the hexapod are in this makerworld project : https://makerworld.com/fr/models/2695985-scorpius-github-project#profileId-2987952
+
+The numbers of parts that are needed to build the complete hexapod are listed in tall of the BOMs
